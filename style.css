@@ -1,0 +1,192 @@
+.container {
+  max-width: 1300px !important;
+}
+
+.container2 {
+  background-image: url("https://preview.colorlib.com/theme/passport/images/hero_1.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  background-position: center center;
+  position: relative;
+  z-index: 1;
+  color: #fff;
+}
+
+.container2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.35);
+  z-index: -1;
+}
+
+.site-logo {
+  font-size: 24px;
+  font-family: "Playfair Display", serif;
+}
+
+.list {
+  display: flex;
+  padding: 0 0 0 32px;
+  float: left;
+  margin-left: -140px;
+
+}
+.box1 {
+  padding: 33px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.item {
+  padding: 13px 15px;
+  font-size: 14px;
+  color: #ffffffb3;
+  position: relative;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.item:hover {
+  color: white;
+}
+
+.sub-menu {
+  background-color: white;
+  position: absolute;
+  opacity: 0;
+  left: 0;
+  margin-right: 30px;
+  visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  margin-top: 15px;
+  width: 180px;
+  transition: 0.2s;
+  padding: 20px 13px;
+}
+
+.sub-menu li {
+  padding: 7px;
+  color: black;
+  transition: 0.3s;
+}
+.sub-menu-1 {
+  margin-left: 160px;
+  margin-top: -20px;
+}
+.item-1:hover > .sub-menu {
+  visibility: visible;
+  opacity: 1;
+}
+
+.sub-menu li:hover {
+  color: #fc8621;
+}
+
+.fa-chevron-down {
+  font-size: 8px;
+  position: relative;
+  top: -4px;
+}
+
+.fa-chevron-right {
+  font-size: 8px;
+  margin-left: 50px;
+}
+
+.better {
+  font-family: "Playfair Display", serif;
+  font-size: 60px;
+  margin: 0 0 48px;
+}
+
+
+
+.contact {
+  font-size: 14px;
+  background: none;
+  border: none;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 30px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  margin-left: 100px;
+}
+
+.text {
+  width: 480px;
+  height: 200px;
+  margin-top: 110px;
+  line-height: 1.2;
+}
+
+.social {
+  margin-top: 60px;
+  display: flex;
+}
+.fa-circle-play {
+  font-size: 50px;
+  margin-right: 10px;
+}
+.watch {
+  margin-top: 15px;
+}
+
+.address {
+  margin-top: 150px;
+  margin-left: 40px;
+}
+
+.icon {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 50%;
+  margin-right: 15px;
+}
+
+.margin {
+  margin: 122px 0 !important;
+}
+.about {
+  font-size: 18px;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #fc8621;
+  font-family: "Open Sans", sans-serif;
+}
+
+.head {
+  font-size: 46px;
+  color: #000;
+  font-weight: 700;
+  font-family: "Playfair Display", serif;
+  margin: 0 0 16px;
+}
+.text2 {
+  font-size: 14px;
+  margin: 0 0 16px;
+  color: #212529;
+  line-height: 1.7 ;
+  font-family: "Open Sans", sans-serif;
+}
+
+.btn {
+  padding: 15px 30px;
+  border-radius: 30px;
+  color: #fff;
+  background-color: #fc8621;
+  border-color: #fc8621;
+  border: none;
+  margin: 20px 0;
+  font-size: 16px;
+}
+.sea {
+width: 100%;
+
+}
